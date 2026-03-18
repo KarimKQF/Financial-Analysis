@@ -1,0 +1,19 @@
+2026-03-18 17:57:41,579 [INFO] Logging initialized
+2026-03-18 17:57:41,581 [INFO] Step 1 - Downloading or reusing annual financial statements
+2026-03-18 17:57:41,592 [INFO] Step 2 - Cleaning and standardizing historical financial statements
+2026-03-18 17:57:41,664 [INFO] Standardized financial statements for AAPL
+2026-03-18 17:57:41,717 [INFO] Standardized financial statements for MSFT
+2026-03-18 17:57:41,769 [INFO] Standardized financial statements for NVDA
+2026-03-18 17:57:41,826 [INFO] Standardized financial statements for GOOGL
+2026-03-18 17:57:41,834 [INFO] Step 3 - Building market inputs for valuation ratios
+2026-03-18 17:57:44,017 [INFO] Step 4 - Computing historical ratios
+2026-03-18 17:57:44,029 [INFO] Step 5 - Forecasting the next two annual periods
+2026-03-18 17:57:44,114 [INFO] Step 6 - Computing forecasted ratios from forecasted inputs only
+2026-03-18 17:57:44,130 [INFO] Step 7 - Collecting ESG data and building an ESG-financial summary
+2026-03-18 17:57:44,518 [INFO] Using manual ESG fallback for AAPL
+2026-03-18 17:57:45,103 [INFO] Using manual ESG fallback for MSFT
+2026-03-18 17:57:45,644 [INFO] Using manual ESG fallback for NVDA
+2026-03-18 17:57:46,022 [INFO] Using manual ESG fallback for GOOGL
+2026-03-18 17:57:46,037 [INFO] Step 8 - Generating figures
+2026-03-18 17:57:57,890 [INFO] Step 9 - Printing academic conclusions
+2026-03-18 17:57:57,939 [INFO] Pipeline completed successfully

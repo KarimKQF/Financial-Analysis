@@ -1,0 +1,13 @@
+Ticker,Statement,Status,Output Path,Notes
+AAPL,income,used_cached_file,data/raw/AAPL_income.csv,
+AAPL,balance,used_cached_file,data/raw/AAPL_balance.csv,
+AAPL,cashflow,used_cached_file,data/raw/AAPL_cashflow.csv,
+MSFT,income,used_cached_file,data/raw/MSFT_income.csv,
+MSFT,balance,used_cached_file,data/raw/MSFT_balance.csv,
+MSFT,cashflow,used_cached_file,data/raw/MSFT_cashflow.csv,
+NVDA,income,used_cached_file,data/raw/NVDA_income.csv,
+NVDA,balance,used_cached_file,data/raw/NVDA_balance.csv,
+NVDA,cashflow,used_cached_file,data/raw/NVDA_cashflow.csv,
+GOOGL,income,used_cached_file,data/raw/GOOGL_income.csv,
+GOOGL,balance,used_cached_file,data/raw/GOOGL_balance.csv,
+GOOGL,cashflow,used_cached_file,data/raw/GOOGL_cashflow.csv,
